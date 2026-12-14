@@ -1,10 +1,6 @@
 <img src="assets/legloriousking.jpg" width="1000" alt="LeDaddy"/>
 
 # Hi 👋, I'm Mikhail Mezhibovskiy 
-Letovo School student from Russia🇷🇺
-
-# 💫 About Me:
-🌱 I’m currently in High school<br>🔭 Studying CS and CP<br> 🏀 School's basketball team <br> 👀 I’m still looking for my calling<br>👯 Feel free to fork my repos<br>💬 Text me about anything<br>⚡️ I'm looking for work and project opportunities<br> 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CrazyMikha2010/CrazyMikha2010/output/pacman-contribution-graph-dark.svg">
